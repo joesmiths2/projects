@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Cup Draft Order 2026</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #1a1a2e; color: #eee; padding: 16px; max-width: 900px; margin: 0 auto; }
+    h1 { text-align: center; margin-bottom: 4px; font-size: 1.5rem; }
+    .subtitle { text-align: center; color: #888; margin-bottom: 24px; font-size: 0.85rem; }
+    table { width: 100%; border-collapse: collapse; margin-bottom: 24px; font-size: 0.9rem; }
+    th { background: #16213e; padding: 10px 8px; text-align: left; position: sticky; top: 0; }
+    td { padding: 10px 8px; border-bottom: 1px solid #2a2a4a; }
+    tr:hover td { background: #16213e; }
+    .pick { font-weight: bold; color: #4fc3f7; }
+    .pts { font-weight: bold; }
+    .section { margin-bottom: 32px; }
+    .section-title { font-size: 1.1rem; margin-bottom: 12px; color: #4fc3f7; cursor: pointer; }
+    .section-title::before { content: '▸ '; }
+    .section-title.open::before { content: '▾ '; }
+    .manager-detail { background: #16213e; border-radius: 8px; padding: 12px; margin-bottom: 12px; }
+    .manager-detail h3 { margin-bottom: 8px; font-size: 0.95rem; }
+    .team-row { display: flex; justify-content: space-between; padding: 4px 0; border-bottom: 1px solid #2a2a4a; font-size: 0.85rem; }
+    .team-row:last-child { border-bottom: none; }
+    .match-card { background: #16213e; border-radius: 6px; padding: 10px 12px; margin-bottom: 8px; font-size: 0.85rem; display: flex; justify-content: space-between; align-items: center; }
+    .match-date { color: #888; font-size: 0.75rem; }
+    .match-teams { flex: 1; text-align: center; }
+    .highlight { border-left: 3px solid #4fc3f7; }
+    .rules { background: #16213e; border-radius: 8px; padding: 16px; font-size: 0.85rem; line-height: 1.6; display: none; }
+    .rules.open { display: block; }
+    .rules table { margin: 8px 0; }
+    .rules th, .rules td { padding: 4px 8px; }
+    .empty { text-align: center; color: #666; padding: 32px; }
+    @media (max-width: 600px) { table { font-size: 0.8rem; } th, td { padding: 8px 4px; } }
+  </style>
+</head>
+<body>
+  <h1>⚽ World Cup Draft Order 2026</h1>
+  <p class="subtitle">Draft pick order determined by World Cup team performance</p>
+
+  <div class="section">
+    <table id="leaderboard">
+      <thead><tr><th>#</th><th>Pick</th><th>Manager</th><th>Pts</th><th>GS</th><th>GC</th></tr></thead>
+      <tbody id="leaderboard-body"></tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-title open" onclick="toggle('details')">Manager Breakdowns</div>
+    <div id="details"></div>
+  </div>
+
+  <div class="section">
+    <div class="section-title open" onclick="toggle('upcoming')">Upcoming Matches</div>
+    <div id="upcoming"></div>
+  </div>
+
+  <div class="section">
+    <div class="section-title" onclick="toggle('rules')">Scoring Rules</div>
+    <div id="rules" class="rules">
+      <p><strong>Group Stage:</strong> Win = 3, Draw = 1, Loss = 0</p>
+      <p><strong>Knockout Progression (cumulative):</strong></p>
+      <table>
+        <tr><th>Stage</th><th>Points</th><th>Cumulative</th></tr>
+        <tr><td>Round of 32</td><td>+1</td><td>1</td></tr>
+        <tr><td>Round of 16</td><td>+2</td><td>3</td></tr>
+        <tr><td>Quarter-final</td><td>+3</td><td>6</td></tr>
+        <tr><td>Semi-final</td><td>+5</td><td>11</td></tr>
+        <tr><td>Final</td><td>+8</td><td>19</td></tr>
+        <tr><td>Winner</td><td>+12</td><td>31</td></tr>
+      </table>
+      <p><strong>Tiebreakers (in order):</strong></p>
+      <ol style="padding-left:20px;margin-top:4px;">
+        <li>Most total goals scored (includes extra time, excludes penalties)</li>
+        <li>Fewest total goals conceded</li>
+        <li>Random draw / coin flip</li>
+      </ol>
+    </div>
+  </div>
+
+  <script>
+    const STAGE_ORDER = ['group','round-of-32','round-of-16','quarter-final','semi-final','final'];
+    const PROGRESSION = {'round-of-32':1,'round-of-16':2,'quarter-final':3,'semi-final':5,'final':8,'winner':12};
+    const STAGE_LABELS = {'group':'Groups','round-of-32':'R32','round-of-16':'R16','quarter-final':'QF','semi-final':'SF','final':'Final','winner':'Winner'};
+
+    function toggle(id) {
+      const el = document.getElementById(id);
+      const title = el.previousElementSibling;
+      el.classList.toggle('open');
+      title.classList.toggle('open');
+    }
+
+    function isWinner(team, results) {
+      const f = results.find(m => m.stage === 'final');
+      if (!f) return false;
+      const hg = f.homeGoals + (f.extraTimeHomeGoals||0);
+      const ag = f.awayGoals + (f.extraTimeAwayGoals||0);
+      if (hg > ag) return f.homeTeam === team;
+      if (ag > hg) return f.awayTeam === team;
+      if ((f.penaltyHomeGoals||0) > (f.penaltyAwayGoals||0)) return f.homeTeam === team;
+      return f.awayTeam === team;
+    }
+
+    function scoreTeam(team, results) {
+      let gp = 0, gs = 0, gc = 0, maxStage = 'group';
+      for (const m of results) {
+        if (m.homeTeam !== team && m.awayTeam !== team) continue;
+        const isHome = m.homeTeam === team;
+        const ht = m.homeGoals + (m.extraTimeHomeGoals||0);
+        const at = m.awayGoals + (m.extraTimeAwayGoals||0);
+        const s = isHome ? ht : at, c = isHome ? at : ht;
+        gs += s; gc += c;
+        if (m.stage === 'group') { if (s > c) gp += 3; else if (s === c) gp += 1; }
+        if (STAGE_ORDER.indexOf(m.stage) > STAGE_ORDER.indexOf(maxStage)) maxStage = m.stage;
+      }
+      let pp = 0;
+      for (const [st, pts] of Object.entries(PROGRESSION)) {
+        if (st === 'winner') { if (isWinner(team, results)) pp += pts; }
+        else if (STAGE_ORDER.indexOf(maxStage) >= STAGE_ORDER.indexOf(st)) pp += pts;
+      }
+      const reached = isWinner(team, results) ? 'winner' : maxStage;
+      return { team, gp, pp, total: gp + pp, gs, gc, reached };
+    }
+
+    function getLeaderboard(draft, results) {
+      const mgrs = draft.map(({manager, teams}) => {
+        const ts = teams.map(t => scoreTeam(t, results));
+        return { manager, teams: ts, total: ts.reduce((s,t) => s+t.total, 0), gs: ts.reduce((s,t) => s+t.gs, 0), gc: ts.reduce((s,t) => s+t.gc, 0) };
+      });
+      mgrs.sort((a,b) => b.total - a.total || b.gs - a.gs || a.gc - b.gc);
+      return mgrs.map((e,i) => ({...e, rank: i+1, pick: i+1}));
+    }
+
+    async function loadData() {
+      const [draftRes, resultsRes, teamsRes, scheduleRes] = await Promise.all([
+        fetch('data/draft.json'), fetch('data/results.json'), fetch('data/teams.json'), fetch('data/schedule.json').catch(() => null)
+      ]);
+      return {
+        draft: await draftRes.json(),
+        results: await resultsRes.json(),
+        teams: await teamsRes.json(),
+        schedule: scheduleRes && scheduleRes.ok ? await scheduleRes.json() : []
+      };
+    }
+
+    function teamFlag(name, teams) {
+      const t = teams.find(t => t.name === name);
+      return t ? t.flag : '';
+    }
+
+    function render({ draft, results, teams, schedule }) {
+      const lb = getLeaderboard(draft, results);
+      const tbody = document.getElementById('leaderboard-body');
+      tbody.innerHTML = lb.map(e => `<tr><td>${e.rank}</td><td class="pick">${e.pick}</td><td>${e.manager}</td><td class="pts">${e.total}</td><td>${e.gs}</td><td>${e.gc}</td></tr>`).join('');
+
+      const details = document.getElementById('details');
+      details.innerHTML = lb.map(e => `<div class="manager-detail"><h3>${e.manager} — ${e.total} pts (Pick #${e.pick})</h3>${e.teams.map(t => `<div class="team-row"><span>${teamFlag(t.team, teams)} ${t.team}</span><span>Group: ${t.gp} | KO: ${t.pp} | Total: ${t.total} | ${STAGE_LABELS[t.reached] || t.reached}</span></div>`).join('')}</div>`).join('');
+
+      // Upcoming matches
+      const upcoming = document.getElementById('upcoming');
+      const managerOf = {};
+      draft.forEach(({manager, teams: t}) => t.forEach(team => managerOf[team] = manager));
+
+      if (!schedule.length) {
+        upcoming.innerHTML = '<div class="empty">No schedule data. Run <code>npm run update-results</code> to fetch.</div>';
+      } else {
+        const today = new Date().toISOString().split('T')[0];
+        const future = schedule.filter(m => m.date >= today).slice(0, 20);
+        upcoming.innerHTML = future.map(m => {
+          const hMgr = managerOf[m.homeTeam] || '';
+          const aMgr = managerOf[m.awayTeam] || '';
+          const isHeadToHead = hMgr && aMgr && hMgr !== aMgr;
+          return `<div class="match-card${isHeadToHead ? ' highlight' : ''}"><span class="match-date">${m.date}</span><span class="match-teams">${teamFlag(m.homeTeam, teams)} ${m.homeTeam} vs ${m.awayTeam} ${teamFlag(m.awayTeam, teams)}</span><span class="match-date">${hMgr || '-'} / ${aMgr || '-'}</span></div>`;
+        }).join('') || '<div class="empty">No upcoming matches.</div>';
+      }
+    }
+
+    loadData().then(render).catch(e => { document.body.innerHTML = `<p class="empty">Error loading data: ${e.message}</p>`; });
+  </script>
+</body>
+</html>

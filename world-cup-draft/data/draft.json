@@ -1,0 +1,14 @@
+[
+  { "manager": "Manager 1", "teams": ["Brazil", "Sweden", "Saudi Arabia", "Haiti"] },
+  { "manager": "Manager 2", "teams": ["Argentina", "Japan", "Cape Verde", "Jordan"] },
+  { "manager": "Manager 3", "teams": ["France", "Colombia", "Iran", "Curaçao"] },
+  { "manager": "Manager 4", "teams": ["Spain", "Croatia", "Egypt", "Uzbekistan"] },
+  { "manager": "Manager 5", "teams": ["England", "Netherlands", "Iraq", "New Zealand"] },
+  { "manager": "Manager 6", "teams": ["Germany", "Uruguay", "Scotland", "Panama"] },
+  { "manager": "Manager 7", "teams": ["Portugal", "Belgium", "Austria", "Ghana"] },
+  { "manager": "Manager 8", "teams": ["United States", "Morocco", "Senegal", "Czech Republic"] },
+  { "manager": "Manager 9", "teams": ["Mexico", "Switzerland", "South Korea", "DR Congo"] },
+  { "manager": "Manager 10", "teams": ["Canada", "Ecuador", "Norway", "Tunisia"] },
+  { "manager": "Manager 11", "teams": ["Australia", "Algeria", "Qatar", "South Africa"] },
+  { "manager": "Manager 12", "teams": ["Turkey", "Paraguay", "Ivory Coast", "Bosnia and Herzegovina"] }
+]
