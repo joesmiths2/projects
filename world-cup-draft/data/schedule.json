@@ -1,0 +1,698 @@
+[
+  {
+    "homeTeam": "Mexico",
+    "awayTeam": "South Africa",
+    "stage": "group",
+    "group": "A",
+    "date": "2026-06-11"
+  },
+  {
+    "homeTeam": "South Korea",
+    "awayTeam": "Czechia",
+    "stage": "group",
+    "group": "A",
+    "date": "2026-06-12"
+  },
+  {
+    "homeTeam": "Canada",
+    "awayTeam": "Bosnia-Herzegovina",
+    "stage": "group",
+    "group": "B",
+    "date": "2026-06-12"
+  },
+  {
+    "homeTeam": "United States",
+    "awayTeam": "Paraguay",
+    "stage": "group",
+    "group": "D",
+    "date": "2026-06-13"
+  },
+  {
+    "homeTeam": "Qatar",
+    "awayTeam": "Switzerland",
+    "stage": "group",
+    "group": "B",
+    "date": "2026-06-13"
+  },
+  {
+    "homeTeam": "Brazil",
+    "awayTeam": "Morocco",
+    "stage": "group",
+    "group": "C",
+    "date": "2026-06-13"
+  },
+  {
+    "homeTeam": "Haiti",
+    "awayTeam": "Scotland",
+    "stage": "group",
+    "group": "C",
+    "date": "2026-06-14"
+  },
+  {
+    "homeTeam": "Australia",
+    "awayTeam": "Turkey",
+    "stage": "group",
+    "group": "D",
+    "date": "2026-06-14"
+  },
+  {
+    "homeTeam": "Germany",
+    "awayTeam": "Curaçao",
+    "stage": "group",
+    "group": "E",
+    "date": "2026-06-14"
+  },
+  {
+    "homeTeam": "Netherlands",
+    "awayTeam": "Japan",
+    "stage": "group",
+    "group": "F",
+    "date": "2026-06-14"
+  },
+  {
+    "homeTeam": "Ivory Coast",
+    "awayTeam": "Ecuador",
+    "stage": "group",
+    "group": "E",
+    "date": "2026-06-14"
+  },
+  {
+    "homeTeam": "Sweden",
+    "awayTeam": "Tunisia",
+    "stage": "group",
+    "group": "F",
+    "date": "2026-06-15"
+  },
+  {
+    "homeTeam": "Spain",
+    "awayTeam": "Cape Verde Islands",
+    "stage": "group",
+    "group": "H",
+    "date": "2026-06-15"
+  },
+  {
+    "homeTeam": "Belgium",
+    "awayTeam": "Egypt",
+    "stage": "group",
+    "group": "G",
+    "date": "2026-06-15"
+  },
+  {
+    "homeTeam": "Saudi Arabia",
+    "awayTeam": "Uruguay",
+    "stage": "group",
+    "group": "H",
+    "date": "2026-06-15"
+  },
+  {
+    "homeTeam": "Iran",
+    "awayTeam": "New Zealand",
+    "stage": "group",
+    "group": "G",
+    "date": "2026-06-16"
+  },
+  {
+    "homeTeam": "France",
+    "awayTeam": "Senegal",
+    "stage": "group",
+    "group": "I",
+    "date": "2026-06-16"
+  },
+  {
+    "homeTeam": "Iraq",
+    "awayTeam": "Norway",
+    "stage": "group",
+    "group": "I",
+    "date": "2026-06-16"
+  },
+  {
+    "homeTeam": "Argentina",
+    "awayTeam": "Algeria",
+    "stage": "group",
+    "group": "J",
+    "date": "2026-06-17"
+  },
+  {
+    "homeTeam": "Austria",
+    "awayTeam": "Jordan",
+    "stage": "group",
+    "group": "J",
+    "date": "2026-06-17"
+  },
+  {
+    "homeTeam": "Portugal",
+    "awayTeam": "Congo DR",
+    "stage": "group",
+    "group": "K",
+    "date": "2026-06-17"
+  },
+  {
+    "homeTeam": "England",
+    "awayTeam": "Croatia",
+    "stage": "group",
+    "group": "L",
+    "date": "2026-06-17"
+  },
+  {
+    "homeTeam": "Ghana",
+    "awayTeam": "Panama",
+    "stage": "group",
+    "group": "L",
+    "date": "2026-06-17"
+  },
+  {
+    "homeTeam": "Uzbekistan",
+    "awayTeam": "Colombia",
+    "stage": "group",
+    "group": "K",
+    "date": "2026-06-18"
+  },
+  {
+    "homeTeam": "Czechia",
+    "awayTeam": "South Africa",
+    "stage": "group",
+    "group": "A",
+    "date": "2026-06-18"
+  },
+  {
+    "homeTeam": "Switzerland",
+    "awayTeam": "Bosnia-Herzegovina",
+    "stage": "group",
+    "group": "B",
+    "date": "2026-06-18"
+  },
+  {
+    "homeTeam": "Canada",
+    "awayTeam": "Qatar",
+    "stage": "group",
+    "group": "B",
+    "date": "2026-06-18"
+  },
+  {
+    "homeTeam": "Mexico",
+    "awayTeam": "South Korea",
+    "stage": "group",
+    "group": "A",
+    "date": "2026-06-19"
+  },
+  {
+    "homeTeam": "United States",
+    "awayTeam": "Australia",
+    "stage": "group",
+    "group": "D",
+    "date": "2026-06-19"
+  },
+  {
+    "homeTeam": "Scotland",
+    "awayTeam": "Morocco",
+    "stage": "group",
+    "group": "C",
+    "date": "2026-06-19"
+  },
+  {
+    "homeTeam": "Brazil",
+    "awayTeam": "Haiti",
+    "stage": "group",
+    "group": "C",
+    "date": "2026-06-20"
+  },
+  {
+    "homeTeam": "Turkey",
+    "awayTeam": "Paraguay",
+    "stage": "group",
+    "group": "D",
+    "date": "2026-06-20"
+  },
+  {
+    "homeTeam": "Netherlands",
+    "awayTeam": "Sweden",
+    "stage": "group",
+    "group": "F",
+    "date": "2026-06-20"
+  },
+  {
+    "homeTeam": "Germany",
+    "awayTeam": "Ivory Coast",
+    "stage": "group",
+    "group": "E",
+    "date": "2026-06-20"
+  },
+  {
+    "homeTeam": "Ecuador",
+    "awayTeam": "Curaçao",
+    "stage": "group",
+    "group": "E",
+    "date": "2026-06-21"
+  },
+  {
+    "homeTeam": "Tunisia",
+    "awayTeam": "Japan",
+    "stage": "group",
+    "group": "F",
+    "date": "2026-06-21"
+  },
+  {
+    "homeTeam": "Spain",
+    "awayTeam": "Saudi Arabia",
+    "stage": "group",
+    "group": "H",
+    "date": "2026-06-21"
+  },
+  {
+    "homeTeam": "Belgium",
+    "awayTeam": "Iran",
+    "stage": "group",
+    "group": "G",
+    "date": "2026-06-21"
+  },
+  {
+    "homeTeam": "Uruguay",
+    "awayTeam": "Cape Verde Islands",
+    "stage": "group",
+    "group": "H",
+    "date": "2026-06-21"
+  },
+  {
+    "homeTeam": "New Zealand",
+    "awayTeam": "Egypt",
+    "stage": "group",
+    "group": "G",
+    "date": "2026-06-22"
+  },
+  {
+    "homeTeam": "Argentina",
+    "awayTeam": "Austria",
+    "stage": "group",
+    "group": "J",
+    "date": "2026-06-22"
+  },
+  {
+    "homeTeam": "France",
+    "awayTeam": "Iraq",
+    "stage": "group",
+    "group": "I",
+    "date": "2026-06-22"
+  },
+  {
+    "homeTeam": "Norway",
+    "awayTeam": "Senegal",
+    "stage": "group",
+    "group": "I",
+    "date": "2026-06-23"
+  },
+  {
+    "homeTeam": "Jordan",
+    "awayTeam": "Algeria",
+    "stage": "group",
+    "group": "J",
+    "date": "2026-06-23"
+  },
+  {
+    "homeTeam": "Portugal",
+    "awayTeam": "Uzbekistan",
+    "stage": "group",
+    "group": "K",
+    "date": "2026-06-23"
+  },
+  {
+    "homeTeam": "England",
+    "awayTeam": "Ghana",
+    "stage": "group",
+    "group": "L",
+    "date": "2026-06-23"
+  },
+  {
+    "homeTeam": "Panama",
+    "awayTeam": "Croatia",
+    "stage": "group",
+    "group": "L",
+    "date": "2026-06-23"
+  },
+  {
+    "homeTeam": "Colombia",
+    "awayTeam": "Congo DR",
+    "stage": "group",
+    "group": "K",
+    "date": "2026-06-24"
+  },
+  {
+    "homeTeam": "Switzerland",
+    "awayTeam": "Canada",
+    "stage": "group",
+    "group": "B",
+    "date": "2026-06-24"
+  },
+  {
+    "homeTeam": "Bosnia-Herzegovina",
+    "awayTeam": "Qatar",
+    "stage": "group",
+    "group": "B",
+    "date": "2026-06-24"
+  },
+  {
+    "homeTeam": "Morocco",
+    "awayTeam": "Haiti",
+    "stage": "group",
+    "group": "C",
+    "date": "2026-06-24"
+  },
+  {
+    "homeTeam": "Scotland",
+    "awayTeam": "Brazil",
+    "stage": "group",
+    "group": "C",
+    "date": "2026-06-24"
+  },
+  {
+    "homeTeam": "Czechia",
+    "awayTeam": "Mexico",
+    "stage": "group",
+    "group": "A",
+    "date": "2026-06-25"
+  },
+  {
+    "homeTeam": "South Africa",
+    "awayTeam": "South Korea",
+    "stage": "group",
+    "group": "A",
+    "date": "2026-06-25"
+  },
+  {
+    "homeTeam": "Ecuador",
+    "awayTeam": "Germany",
+    "stage": "group",
+    "group": "E",
+    "date": "2026-06-25"
+  },
+  {
+    "homeTeam": "Curaçao",
+    "awayTeam": "Ivory Coast",
+    "stage": "group",
+    "group": "E",
+    "date": "2026-06-25"
+  },
+  {
+    "homeTeam": "Tunisia",
+    "awayTeam": "Netherlands",
+    "stage": "group",
+    "group": "F",
+    "date": "2026-06-25"
+  },
+  {
+    "homeTeam": "Japan",
+    "awayTeam": "Sweden",
+    "stage": "group",
+    "group": "F",
+    "date": "2026-06-25"
+  },
+  {
+    "homeTeam": "Turkey",
+    "awayTeam": "United States",
+    "stage": "group",
+    "group": "D",
+    "date": "2026-06-26"
+  },
+  {
+    "homeTeam": "Paraguay",
+    "awayTeam": "Australia",
+    "stage": "group",
+    "group": "D",
+    "date": "2026-06-26"
+  },
+  {
+    "homeTeam": "Norway",
+    "awayTeam": "France",
+    "stage": "group",
+    "group": "I",
+    "date": "2026-06-26"
+  },
+  {
+    "homeTeam": "Senegal",
+    "awayTeam": "Iraq",
+    "stage": "group",
+    "group": "I",
+    "date": "2026-06-26"
+  },
+  {
+    "homeTeam": "Uruguay",
+    "awayTeam": "Spain",
+    "stage": "group",
+    "group": "H",
+    "date": "2026-06-27"
+  },
+  {
+    "homeTeam": "Cape Verde Islands",
+    "awayTeam": "Saudi Arabia",
+    "stage": "group",
+    "group": "H",
+    "date": "2026-06-27"
+  },
+  {
+    "homeTeam": "New Zealand",
+    "awayTeam": "Belgium",
+    "stage": "group",
+    "group": "G",
+    "date": "2026-06-27"
+  },
+  {
+    "homeTeam": "Egypt",
+    "awayTeam": "Iran",
+    "stage": "group",
+    "group": "G",
+    "date": "2026-06-27"
+  },
+  {
+    "homeTeam": "Panama",
+    "awayTeam": "England",
+    "stage": "group",
+    "group": "L",
+    "date": "2026-06-27"
+  },
+  {
+    "homeTeam": "Croatia",
+    "awayTeam": "Ghana",
+    "stage": "group",
+    "group": "L",
+    "date": "2026-06-27"
+  },
+  {
+    "homeTeam": "Colombia",
+    "awayTeam": "Portugal",
+    "stage": "group",
+    "group": "K",
+    "date": "2026-06-27"
+  },
+  {
+    "homeTeam": "Congo DR",
+    "awayTeam": "Uzbekistan",
+    "stage": "group",
+    "group": "K",
+    "date": "2026-06-27"
+  },
+  {
+    "homeTeam": "Jordan",
+    "awayTeam": "Argentina",
+    "stage": "group",
+    "group": "J",
+    "date": "2026-06-28"
+  },
+  {
+    "homeTeam": "Algeria",
+    "awayTeam": "Austria",
+    "stage": "group",
+    "group": "J",
+    "date": "2026-06-28"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-32",
+    "date": "2026-06-28"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-32",
+    "date": "2026-06-29"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-32",
+    "date": "2026-06-29"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-32",
+    "date": "2026-06-30"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-32",
+    "date": "2026-06-30"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-32",
+    "date": "2026-06-30"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-32",
+    "date": "2026-07-01"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-32",
+    "date": "2026-07-01"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-32",
+    "date": "2026-07-01"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-32",
+    "date": "2026-07-02"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-32",
+    "date": "2026-07-02"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-32",
+    "date": "2026-07-02"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-32",
+    "date": "2026-07-03"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-32",
+    "date": "2026-07-03"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-32",
+    "date": "2026-07-03"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-32",
+    "date": "2026-07-04"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-16",
+    "date": "2026-07-04"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-16",
+    "date": "2026-07-04"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-16",
+    "date": "2026-07-05"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-16",
+    "date": "2026-07-06"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-16",
+    "date": "2026-07-06"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-16",
+    "date": "2026-07-07"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-16",
+    "date": "2026-07-07"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "round-of-16",
+    "date": "2026-07-07"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "quarter-final",
+    "date": "2026-07-09"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "quarter-final",
+    "date": "2026-07-10"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "quarter-final",
+    "date": "2026-07-11"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "quarter-final",
+    "date": "2026-07-12"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "semi-final",
+    "date": "2026-07-14"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "semi-final",
+    "date": "2026-07-15"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "third-place",
+    "date": "2026-07-18"
+  },
+  {
+    "homeTeam": null,
+    "awayTeam": null,
+    "stage": "final",
+    "date": "2026-07-19"
+  }
+]
